@@ -71,7 +71,10 @@
     if (far >= 0.1) add(pills, "span", far.toFixed(1) + " km");
     if (golf && d.status !== "finished") add(pills, "span", "Code " + d.code);
     if (golf && d.status === "playing") add(pills, "span", "Playing now");
-    if (golf && d.status === "finished") add(pills, "span", "Finished");
+    if (golf && d.status === "finished") {
+      add(pills, "span", "Finished");
+      $("open").textContent = "Open in Tipple";
+    }
 
     if (d.locked) {
       $("lock").textContent = "This game has a password, so the course is hidden here. Ask the host for it.";
