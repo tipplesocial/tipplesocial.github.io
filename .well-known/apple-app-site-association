@@ -1,0 +1,25 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "3TAT5JW72X.tipplesocial.app"
+        ],
+        "components": [
+          {
+            "/": "/crawl/*",
+            "?": {
+              "id": "?*"
+            }
+          },
+          {
+            "/": "/golf/*",
+            "?": {
+              "id": "?*"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
